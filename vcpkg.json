@@ -1,0 +1,14 @@
+{
+  "dependencies": [
+    "glad",
+    "glfw3",
+    {
+      "name": "imgui",
+      "features": [
+        "glfw-binding",
+        "opengl3-binding"
+      ]
+    },
+    "stb"
+  ]
+}
